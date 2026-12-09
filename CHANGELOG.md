@@ -2,6 +2,10 @@
 
 All notable changes to Mira are listed here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## 0.2.2
+
+- Updated Rust and CI dependencies.
+
 ## 0.2.1
 
 - The README, the agent skills, and the npm and Cargo packages link to the Mira site at https://miraweb.in.
