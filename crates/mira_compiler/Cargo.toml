@@ -25,7 +25,7 @@ serde_yaml = "0.9.34"
 sha2 = "0.11.0"
 syntect = { version = "5.3.0", default-features = false, features = ["default-syntaxes", "regex-fancy", "html", "parsing"] }
 toml = "1.1.6"
-walkdir = "2.5.0"
+walkdir = "3.1.1"
 
 # HTTPS for collections from a CMS or JSON API. Windows and macOS use the
 # system TLS library, and other platforms use rustls, so no build needs
